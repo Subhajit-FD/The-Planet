@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Planets</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-black">
+    <div id="pre-loader" class="bg-black w-full h-screen absolute top-0 left-0 z-50 text-white font-['Tektur'] flex items-center justify-center text-2xl"></div>
+    <div class="w-full h-screen fixed top-0 left-0">
+      <div class="absolute top-20 left-1/2 transform -translate-x-1/2 text-white flex flex-col gap-2 text-center">
+        <h1 id="title" class="text-6xl leading-none tracking-tighter capitalize font-['Tektur'] font-light">earth</h1>
+        <p id="subtitle" class="text-sm font-light text-zinc-400 font-[Cascadia Code]">Lorem ipsum dolor sit amet.</p>
+        <hr class="border-none h-px w-96 bg-gradient-to-r from-transparent via-white to-transparent">
+      </div>
+      <canvas  id="canvas"></canvas>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
